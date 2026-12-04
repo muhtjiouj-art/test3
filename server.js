@@ -1,4 +1,3 @@
-cat << 'EOF' > server.js
 const express = require("express");
 const cors = require("cors");
 const QRCode = require("qrcode");
@@ -142,4 +141,3 @@ app.listen(PORT, "0.0.0.0", () => {
   console.log(`Server running on port ${PORT}`);
   startWhatsApp().catch((err) => console.error("WhatsApp start error:", err));
 });
-EOF  
